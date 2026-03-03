@@ -113,7 +113,7 @@ type SelectOption = {
 };
 
 const AIR_PORTS =
-  "https://cgw60e5r5d.execute-api.us-east-1.amazonaws.com/test01/getData";
+  "https://n0cs9ch9nd.execute-api.us-east-1.amazonaws.com/test/getData";
 
 
 
